@@ -1,0 +1,10 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { applyRules, validateCatalog } from './policy.mjs';
+const rule = { region: 'Тест', materialCode: 'PET_BOTTLE_CLEAN', category: 'PLASTIC', instruction: 'fixture', source: 'https://example.org', verified: true, validUntil: '2099-01-01' };
+const observation = { name: 'Бутылка', material: 'PET', materialCode: 'PET_BOTTLE_CLEAN', confidence: .95, questions: [] };
+test('only exact verified local rule supplies instructions', () => { assert.equal(applyRules(observation, 'Тест', [rule]).verified, true); for (const r of [{ ...rule, region: 'Другой' }, { ...rule, verified: false }, { ...rule, validUntil: '2000-01-01' }, { ...rule, materialCode: 'OTHER' }]) assert.equal(applyRules(observation, 'Тест', [r]).instruction, ''); });
+test('uncertainty never assigns category', () => assert.equal(applyRules({ ...observation, confidence: .3 }, 'Тест', [rule]).category, null));
+test('unknown materials cannot inherit a general category rule', () => assert.equal(applyRules({ ...observation, materialCode: 'UNKNOWN' }, 'Тест', [rule]).verified, false));
+test('invalid confidence is rejected', () => assert.throws(() => applyRules({ ...observation, confidence: 2 }, 'Тест', [rule])));
+test('catalog rejects fictional incomplete points', () => assert.throws(() => validateCatalog({ rules: [], points: [{ name: 'test' }], events: [], products: [], banner: {} })));
