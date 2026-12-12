@@ -1,0 +1,1862 @@
+[
+  {
+    "a": "dataset-resized/cardboard/cardboard10.jpg",
+    "b": "dataset-resized/cardboard/cardboard2.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard2.jpg",
+    "b": "dataset-resized/cardboard/cardboard221.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/cardboard/cardboard249.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/cardboard/cardboard311.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard130.jpg",
+    "b": "dataset-resized/cardboard/cardboard325.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard15.jpg",
+    "b": "dataset-resized/cardboard/cardboard361.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard386.jpg",
+    "b": "dataset-resized/cardboard/cardboard72.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/cardboard/cardboard75.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard2.jpg",
+    "b": "dataset-resized/cardboard/cardboard83.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard208.jpg",
+    "b": "dataset-resized/cardboard/cardboard83.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/cardboard/cardboard83.jpg",
+    "distance": 1,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard249.jpg",
+    "b": "dataset-resized/cardboard/cardboard83.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard311.jpg",
+    "b": "dataset-resized/cardboard/cardboard83.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard346.jpg",
+    "b": "dataset-resized/cardboard/cardboard83.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard75.jpg",
+    "b": "dataset-resized/cardboard/cardboard83.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/glass/glass10.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass115.jpg",
+    "b": "dataset-resized/glass/glass127.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard2.jpg",
+    "b": "dataset-resized/glass/glass147.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard151.jpg",
+    "b": "dataset-resized/glass/glass155.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/glass/glass183.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard249.jpg",
+    "b": "dataset-resized/glass/glass183.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/glass/glass183.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass147.jpg",
+    "b": "dataset-resized/glass/glass183.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/glass/glass188.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/glass/glass3.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass15.jpg",
+    "b": "dataset-resized/glass/glass3.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass183.jpg",
+    "b": "dataset-resized/glass/glass3.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass115.jpg",
+    "b": "dataset-resized/glass/glass339.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass127.jpg",
+    "b": "dataset-resized/glass/glass339.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass281.jpg",
+    "b": "dataset-resized/glass/glass344.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass304.jpg",
+    "b": "dataset-resized/glass/glass404.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/glass/glass456.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/glass/glass5.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass183.jpg",
+    "b": "dataset-resized/glass/glass5.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass188.jpg",
+    "b": "dataset-resized/glass/glass5.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass2.jpg",
+    "b": "dataset-resized/glass/glass5.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass3.jpg",
+    "b": "dataset-resized/glass/glass5.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/metal/metal165.jpg",
+    "b": "dataset-resized/metal/metal166.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard387.jpg",
+    "b": "dataset-resized/metal/metal331.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/metal/metal331.jpg",
+    "b": "dataset-resized/metal/metal337.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass82.jpg",
+    "b": "dataset-resized/metal/metal381.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/metal/metal141.jpg",
+    "b": "dataset-resized/metal/metal390.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/metal/metal120.jpg",
+    "b": "dataset-resized/metal/metal50.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/metal/metal394.jpg",
+    "b": "dataset-resized/metal/metal76.jpg",
+    "distance": 1,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass115.jpg",
+    "b": "dataset-resized/metal/metal91.jpg",
+    "distance": 0,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass127.jpg",
+    "b": "dataset-resized/metal/metal91.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass339.jpg",
+    "b": "dataset-resized/metal/metal91.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard2.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard208.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 1,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard249.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard311.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard346.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard75.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 0,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass10.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass183.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass188.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass3.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass456.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass5.jpg",
+    "b": "dataset-resized/paper/paper110.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper117.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass155.jpg",
+    "b": "dataset-resized/paper/paper117.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass183.jpg",
+    "b": "dataset-resized/paper/paper117.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass188.jpg",
+    "b": "dataset-resized/paper/paper117.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass3.jpg",
+    "b": "dataset-resized/paper/paper117.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass5.jpg",
+    "b": "dataset-resized/paper/paper117.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper117.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper117.jpg",
+    "b": "dataset-resized/paper/paper118.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper119.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard75.jpg",
+    "b": "dataset-resized/paper/paper119.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard2.jpg",
+    "b": "dataset-resized/paper/paper132.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper143.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper143.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper136.jpg",
+    "b": "dataset-resized/paper/paper148.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard208.jpg",
+    "b": "dataset-resized/paper/paper151.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper151.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper151.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper239.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper239.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper239.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper143.jpg",
+    "b": "dataset-resized/paper/paper239.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard341.jpg",
+    "b": "dataset-resized/paper/paper249.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard110.jpg",
+    "b": "dataset-resized/paper/paper277.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper277.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard249.jpg",
+    "b": "dataset-resized/paper/paper277.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper277.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper277.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper277.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper255.jpg",
+    "b": "dataset-resized/paper/paper277.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper180.jpg",
+    "b": "dataset-resized/paper/paper284.jpg",
+    "distance": 1,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper305.jpg",
+    "b": "dataset-resized/paper/paper308.jpg",
+    "distance": 1,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper317.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper317.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper317.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper119.jpg",
+    "b": "dataset-resized/paper/paper329.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard58.jpg",
+    "b": "dataset-resized/paper/paper334.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard256.jpg",
+    "b": "dataset-resized/paper/paper347.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper246.jpg",
+    "b": "dataset-resized/paper/paper349.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard2.jpg",
+    "b": "dataset-resized/paper/paper361.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper361.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper361.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper361.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper361.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper204.jpg",
+    "b": "dataset-resized/paper/paper368.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass18.jpg",
+    "b": "dataset-resized/paper/paper373.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard2.jpg",
+    "b": "dataset-resized/paper/paper383.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper383.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper383.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper383.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard2.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard208.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 1,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard249.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard311.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard346.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard75.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 0,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass10.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass183.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass188.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass3.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass456.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass5.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 0,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper117.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper143.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper151.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper277.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper317.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper361.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper383.jpg",
+    "b": "dataset-resized/paper/paper385.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper185.jpg",
+    "b": "dataset-resized/paper/paper390.jpg",
+    "distance": 1,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper152.jpg",
+    "b": "dataset-resized/paper/paper392.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper265.jpg",
+    "b": "dataset-resized/paper/paper408.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper414.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper414.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper385.jpg",
+    "b": "dataset-resized/paper/paper414.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper249.jpg",
+    "b": "dataset-resized/paper/paper419.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard110.jpg",
+    "b": "dataset-resized/paper/paper444.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper444.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper444.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper444.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper204.jpg",
+    "b": "dataset-resized/paper/paper444.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper444.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper255.jpg",
+    "b": "dataset-resized/paper/paper444.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper277.jpg",
+    "b": "dataset-resized/paper/paper444.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper361.jpg",
+    "b": "dataset-resized/paper/paper444.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper385.jpg",
+    "b": "dataset-resized/paper/paper444.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper345.jpg",
+    "b": "dataset-resized/paper/paper451.jpg",
+    "distance": 0,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper459.jpg",
+    "b": "dataset-resized/paper/paper466.jpg",
+    "distance": 1,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard346.jpg",
+    "b": "dataset-resized/paper/paper475.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper204.jpg",
+    "b": "dataset-resized/paper/paper477.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper368.jpg",
+    "b": "dataset-resized/paper/paper477.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard346.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass210.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper119.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper277.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper322.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper385.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper427.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper444.jpg",
+    "b": "dataset-resized/paper/paper493.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper497.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard75.jpg",
+    "b": "dataset-resized/paper/paper497.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper497.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper497.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper347.jpg",
+    "b": "dataset-resized/paper/paper497.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper385.jpg",
+    "b": "dataset-resized/paper/paper497.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper498.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper498.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper498.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper385.jpg",
+    "b": "dataset-resized/paper/paper498.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard2.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard208.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 1,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard249.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard311.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard346.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard75.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 0,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass10.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass183.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass188.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass3.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass456.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass5.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 0,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper117.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper143.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper151.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper277.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper317.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper361.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper383.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper385.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 0,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper414.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper444.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper493.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper497.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper498.jpg",
+    "b": "dataset-resized/paper/paper50.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard311.jpg",
+    "b": "dataset-resized/paper/paper511.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper373.jpg",
+    "b": "dataset-resized/paper/paper511.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper522.jpg",
+    "b": "dataset-resized/paper/paper534.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard110.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard249.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper255.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper277.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 0,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper385.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper444.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper493.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper50.jpg",
+    "b": "dataset-resized/paper/paper54.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper176.jpg",
+    "b": "dataset-resized/paper/paper549.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard311.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 1,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper277.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper385.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper414.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper444.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper493.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper50.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper54.jpg",
+    "b": "dataset-resized/paper/paper552.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper361.jpg",
+    "b": "dataset-resized/paper/paper557.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper444.jpg",
+    "b": "dataset-resized/paper/paper557.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper540.jpg",
+    "b": "dataset-resized/paper/paper56.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard249.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper143.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper204.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper361.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper385.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper477.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper498.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper50.jpg",
+    "b": "dataset-resized/paper/paper560.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard2.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard221.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard249.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard311.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 2,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard75.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard83.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 1,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass183.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/paper/paper110.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 1,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper239.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper277.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper324.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper361.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper383.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper385.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 1,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper414.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper444.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper493.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper498.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper50.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 1,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper54.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper552.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 1,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper557.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper560.jpg",
+    "b": "dataset-resized/paper/paper582.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper68.jpg",
+    "b": "dataset-resized/paper/paper74.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper147.jpg",
+    "b": "dataset-resized/paper/paper99.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/plastic/plastic118.jpg",
+    "b": "dataset-resized/plastic/plastic137.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper204.jpg",
+    "b": "dataset-resized/plastic/plastic147.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass176.jpg",
+    "b": "dataset-resized/plastic/plastic152.jpg",
+    "distance": 0,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass183.jpg",
+    "b": "dataset-resized/plastic/plastic177.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/plastic/plastic177.jpg",
+    "b": "dataset-resized/plastic/plastic179.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard151.jpg",
+    "b": "dataset-resized/plastic/plastic256.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/metal/metal203.jpg",
+    "b": "dataset-resized/plastic/plastic256.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/plastic/plastic180.jpg",
+    "b": "dataset-resized/plastic/plastic256.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/metal/metal203.jpg",
+    "b": "dataset-resized/plastic/plastic26.jpg",
+    "distance": 1,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/plastic/plastic12.jpg",
+    "b": "dataset-resized/plastic/plastic26.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/plastic/plastic256.jpg",
+    "b": "dataset-resized/plastic/plastic26.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/plastic/plastic17.jpg",
+    "b": "dataset-resized/plastic/plastic275.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/metal/metal204.jpg",
+    "b": "dataset-resized/plastic/plastic294.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/plastic/plastic180.jpg",
+    "b": "dataset-resized/plastic/plastic294.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass262.jpg",
+    "b": "dataset-resized/plastic/plastic299.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/plastic/plastic150.jpg",
+    "b": "dataset-resized/plastic/plastic3.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass389.jpg",
+    "b": "dataset-resized/plastic/plastic332.jpg",
+    "distance": 0,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass325.jpg",
+    "b": "dataset-resized/plastic/plastic336.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/cardboard/cardboard151.jpg",
+    "b": "dataset-resized/plastic/plastic348.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/metal/metal141.jpg",
+    "b": "dataset-resized/plastic/plastic348.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/plastic/plastic296.jpg",
+    "b": "dataset-resized/plastic/plastic358.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/plastic/plastic277.jpg",
+    "b": "dataset-resized/plastic/plastic385.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/plastic/plastic35.jpg",
+    "b": "dataset-resized/plastic/plastic385.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper582.jpg",
+    "b": "dataset-resized/plastic/plastic411.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/plastic/plastic296.jpg",
+    "b": "dataset-resized/plastic/plastic43.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/glass/glass155.jpg",
+    "b": "dataset-resized/plastic/plastic482.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/glass/glass4.jpg",
+    "b": "dataset-resized/plastic/plastic482.jpg",
+    "distance": 3,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/plastic/plastic294.jpg",
+    "b": "dataset-resized/plastic/plastic76.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/plastic/plastic296.jpg",
+    "b": "dataset-resized/plastic/plastic76.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/plastic/plastic294.jpg",
+    "b": "dataset-resized/plastic/plastic90.jpg",
+    "distance": 3,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/plastic/plastic385.jpg",
+    "b": "dataset-resized/plastic/plastic90.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/plastic/plastic43.jpg",
+    "b": "dataset-resized/plastic/plastic90.jpg",
+    "distance": 4,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/plastic/plastic90.jpg",
+    "b": "dataset-resized/trash/trash38.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/plastic/plastic90.jpg",
+    "b": "dataset-resized/trash/trash48.jpg",
+    "distance": 4,
+    "different_labels": true
+  },
+  {
+    "a": "dataset-resized/trash/trash38.jpg",
+    "b": "dataset-resized/trash/trash48.jpg",
+    "distance": 2,
+    "different_labels": false
+  },
+  {
+    "a": "dataset-resized/paper/paper67.jpg",
+    "b": "dataset-resized/trash/trash55.jpg",
+    "distance": 4,
+    "different_labels": true
+  }
+]
