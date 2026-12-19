@@ -1,0 +1,207 @@
+{
+  "archive_sha256": "0bf472790f8b20e5c950d5b5012a9d38af0d3392efd65f8ce171334fc16b07c2",
+  "archive_bytes": 42834870,
+  "images": 2527,
+  "errors": [],
+  "counts": {
+    "cardboard": 403,
+    "glass": 501,
+    "metal": 410,
+    "paper": 594,
+    "plastic": 482,
+    "trash": 137
+  },
+  "dimensions": {
+    "512x384": 2527
+  },
+  "modes": {
+    "RGB": 2527
+  },
+  "exact_file_duplicates": [
+    [
+      "dataset-resized/glass/glass115.jpg",
+      "dataset-resized/metal/metal91.jpg"
+    ],
+    [
+      "dataset-resized/glass/glass176.jpg",
+      "dataset-resized/plastic/plastic152.jpg"
+    ],
+    [
+      "dataset-resized/glass/glass389.jpg",
+      "dataset-resized/plastic/plastic332.jpg"
+    ]
+  ],
+  "exact_pixel_duplicates": [
+    [
+      "dataset-resized/glass/glass115.jpg",
+      "dataset-resized/metal/metal91.jpg"
+    ],
+    [
+      "dataset-resized/glass/glass176.jpg",
+      "dataset-resized/plastic/plastic152.jpg"
+    ],
+    [
+      "dataset-resized/glass/glass389.jpg",
+      "dataset-resized/plastic/plastic332.jpg"
+    ]
+  ],
+  "dhash_candidate_pairs": 310,
+  "dhash_cross_label_candidates": 136,
+  "majority_accuracy": 0.23506133755441236,
+  "imbalance_ratio": 4.335766423357664,
+  "taco": {
+    "metadata_sha256": "812c2e3f0d336b437f276597715de2abb08bb8a641599c45f593d233ec66457b",
+    "images": 1500,
+    "annotations": 4784,
+    "categories": 60,
+    "class_counts": {
+      "Cigarette": 667,
+      "Unlabeled litter": 517,
+      "Plastic film": 451,
+      "Clear plastic bottle": 285,
+      "Other plastic": 273,
+      "Other plastic wrapper": 260,
+      "Drink can": 229,
+      "Plastic bottle cap": 209,
+      "Plastic straw": 157,
+      "Broken glass": 138,
+      "Styrofoam piece": 112,
+      "Glass bottle": 104,
+      "Disposable plastic cup": 104,
+      "Pop tab": 99,
+      "Other carton": 93,
+      "Normal paper": 82,
+      "Metal bottle cap": 80,
+      "Plastic lid": 77,
+      "Paper cup": 67,
+      "Corrugated carton": 64,
+      "Aluminium foil": 62,
+      "Single-use carrier bag": 61,
+      "Other plastic bottle": 50,
+      "Drink carton": 45,
+      "Tissues": 42,
+      "Crisp packet": 39,
+      "Disposable food container": 38,
+      "Plastic utensils": 37,
+      "Food Can": 34,
+      "Garbage bag": 31,
+      "Meal carton": 30,
+      "Rope & strings": 29,
+      "Paper bag": 27,
+      "Scrap metal": 20,
+      "Foam food container": 15,
+      "Foam cup": 13,
+      "Magazine paper": 12,
+      "Wrapping paper": 12,
+      "Egg carton": 11,
+      "Aerosol": 10,
+      "Metal lid": 10,
+      "Spread tub": 9,
+      "Food waste": 8,
+      "Squeezable tube": 7,
+      "Shoe": 7,
+      "Glass cup": 6,
+      "Glass jar": 6,
+      "Aluminium blister pack": 6,
+      "Other plastic container": 6,
+      "Toilet tube": 5,
+      "Six pack rings": 5,
+      "Paper straw": 4,
+      "Plastic glooves": 4,
+      "Tupperware": 4,
+      "Polypropylene bag": 3,
+      "Pizza box": 3,
+      "Battery": 2,
+      "Other plastic cup": 2,
+      "Carded blister pack": 1
+    },
+    "classes_under_20": 26,
+    "invalid_bbox_or_reference": [
+      371,
+      387,
+      707,
+      859,
+      1621,
+      1777,
+      2186
+    ],
+    "licenses": [],
+    "license_distribution": {
+      "None": 715,
+      "CC": 319,
+      "ODBL (c) OpenLitterMap & Contributors": 466
+    },
+    "images_downloaded": false
+  },
+  "author_splits": {
+    "train": {
+      "rows": 1768,
+      "classes": {
+        "cardboard": 287,
+        "paper": 403,
+        "glass": 354,
+        "metal": 286,
+        "trash": 91,
+        "plastic": 347
+      },
+      "missing": []
+    },
+    "val": {
+      "rows": 328,
+      "classes": {
+        "cardboard": 46,
+        "plastic": 61,
+        "glass": 65,
+        "metal": 56,
+        "trash": 17,
+        "paper": 83
+      },
+      "missing": []
+    },
+    "test": {
+      "rows": 431,
+      "classes": {
+        "paper": 108,
+        "cardboard": 70,
+        "glass": 82,
+        "plastic": 74,
+        "metal": 68,
+        "trash": 29
+      },
+      "missing": []
+    },
+    "repeated_filenames": {},
+    "not_in_split": [],
+    "exact_duplicate_cross_split": [
+      {
+        "paths": [
+          "dataset-resized/glass/glass176.jpg",
+          "dataset-resized/plastic/plastic152.jpg"
+        ],
+        "splits": {
+          "dataset-resized/glass/glass176.jpg": [
+            "train"
+          ],
+          "dataset-resized/plastic/plastic152.jpg": [
+            "test"
+          ]
+        }
+      },
+      {
+        "paths": [
+          "dataset-resized/glass/glass389.jpg",
+          "dataset-resized/plastic/plastic332.jpg"
+        ],
+        "splits": {
+          "dataset-resized/glass/glass389.jpg": [
+            "train"
+          ],
+          "dataset-resized/plastic/plastic332.jpg": [
+            "val"
+          ]
+        }
+      }
+    ],
+    "dhash_candidate_cross_split_pairs": 156
+  }
+}
