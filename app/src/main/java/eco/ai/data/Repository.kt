@@ -58,6 +58,8 @@ class Repository(private val context: Context) {
         } catch (e: Exception) { file.delete(); throw e }
     }
     suspend fun recognize(photo: String, answers: String): Recognition = withContext(Dispatchers.IO) {
+        if (setting("endpoint").isBlank()) return@withContext classify(context, photo)
+        check(setting("consent") == "true")
         val base = api()
         val body = MultipartBody.Builder().setType(MultipartBody.FORM)
             .addFormDataPart("region", setting("region"))

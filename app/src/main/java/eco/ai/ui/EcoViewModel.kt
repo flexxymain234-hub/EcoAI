@@ -24,7 +24,7 @@ class EcoViewModel(app: Application) : AndroidViewModel(app) {
     fun photo(uri: Uri, deleteOriginal: Boolean = false) { viewModelScope.launch { mutable.value = mutable.value.copy(busy = true); try { val path = repository.importPhoto(uri); remove(); mutable.value = mutable.value.copy(photo = path, result = null) } catch (e: Exception) { message(e.message) } finally { if (deleteOriginal) runCatching { getApplication<Application>().contentResolver.delete(uri, null, null) }; mutable.value = mutable.value.copy(busy = false) } } }
     fun remove() { val path = mutable.value.photo; if (repository.history().none { it.photo == path }) path?.let { java.io.File(it).delete() }; mutable.value = mutable.value.copy(photo = null, result = null) }
     fun recognize(answers: String = "") { if (mutable.value.busy) return; val path = mutable.value.photo ?: return
-        if (setting("consent") != "true") { message("Разрешите отправку выбранного фото AI-сервису в профиле."); return }
+        if (setting("endpoint").isNotBlank() && setting("consent") != "true") { message("Разрешите отправку выбранного фото AI-сервису в профиле."); return }
         viewModelScope.launch { mutable.value = mutable.value.copy(busy = true, message = null)
             try { val raw = repository.recognize(path, answers)
                 val region = setting("region")

@@ -113,11 +113,11 @@ private val titles = listOf("Сканер", "Карта", "Магазин", "П�
             AsyncImage(File(state.photo), "Выбранный предмет", Modifier.fillMaxWidth().height(176.dp))
             Button(enabled = !state.busy, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp), onClick = {
                 when {
-                    !connected -> setup()
+                    !connected -> vm.recognize()
                     vm.setting("consent") != "true" -> confirmUpload = true
                     else -> vm.recognize()
                 }
-            }) { Text(if (connected) "Распознать фото" else "Подключить распознавание") }
+            }) { Text(if (connected) "Распознать фото" else "Распознать на устройстве") }
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                 IconButton(enabled = !state.busy, onClick = ::takePhoto) { Icon(Icons.Outlined.PhotoCamera, "Переснять") }
                 IconButton(enabled = !state.busy, onClick = ::pickPhoto) { Icon(Icons.Outlined.PhotoLibrary, "Заменить фото") }
@@ -147,13 +147,25 @@ private val titles = listOf("Сканер", "Карта", "Магазин", "П�
             Decision.CLARIFY -> {
                 Text("Не удалось уверенно определить предмет. Сделайте более чёткое фото или снимите маркировку с другой стороны.")
                 (result.questions.ifEmpty { listOf("Какой это материал?", "Есть ли маркировка переработки?", "Есть ли остатки содержимого или разные материалы?") }).forEach { Text("• $it") }
-                OutlinedTextField(answer, { answer = it }, label = { Text("Ваши ответы") }, modifier = Modifier.fillMaxWidth())
+                if (vm.setting("endpoint").isNotBlank()) {
+                    OutlinedTextField(answer, { answer = it }, label = { Text("Ваши ответы") }, modifier = Modifier.fillMaxWidth())
                 Button(enabled = answer.isNotBlank() && !state.busy, onClick = { vm.recognize(answer) }) { Text("Уточнить распознавание") }
+                }
             }
             Decision.LOCAL_RULES_MISSING -> {
+                if (result.region == "offline" && !result.verified) {
+                    Text("Локальная модель • " + (result.category?.title ?: "Материал не определён"))
+                    Text(result.instruction)
+                    if (result.preparation.isNotBlank()) {
+                        Text("Как хранить до сдачи", fontWeight = FontWeight.Bold)
+                        Text(result.preparation)
+                    }
+                    if (result.source.isNotBlank()) Link("Справочник Собиратора", result.source)
+                } else {
                 Text("Материал: ${result.material}")
                 Text(if (vm.setting("region").isBlank()) "Для инструкции по сортировке укажите город в настройках и повторите скан." else "Для этого предмета нет подтверждённых местных правил.")
                 TextButton(onClick = map) { Text("Открыть карту") }
+                }
             }
             else -> {
                 val cat = result.category!!
