@@ -14,6 +14,14 @@ import kotlinx.coroutines.withContext
 
 data class UiState(val photo: String? = null, val result: Recognition? = null, val busy: Boolean = false, val message: String? = null, val scans: List<Scan> = emptyList(), val revision: Int = 0)
 class EcoViewModel(app: Application) : AndroidViewModel(app) {
+    val chat = androidx.compose.runtime.mutableStateListOf<Exchange>()
+    fun ask(text: String, useContext: Boolean = true) {
+        val question = text.trim().take(400)
+        if (question.isEmpty()) return
+        val last = if (useContext) chat.lastOrNull()?.answer?.topic else null
+        chat.add(Exchange(question, SortingAssistant.answer(question, last)))
+        if (chat.size > 40) chat.removeAt(0)
+    }
     val repository = Repository(app)
     private val mutable = MutableStateFlow(UiState(scans = repository.history()))
     val state = mutable.asStateFlow()

@@ -49,7 +49,10 @@ private val titles = listOf("Сканер", "Карта", "Магазин", "П�
     val snack = remember { SnackbarHostState() }
     LaunchedEffect(state.message) { state.message?.let { snack.showSnackbar(it); vm.message(null) } }
     Scaffold(snackbarHost = { SnackbarHost(snack) }, topBar = {
-        TopAppBar(title = { Text("EcoAI", fontWeight = FontWeight.Bold) }, actions = {
+        TopAppBar(title = { Text(if (route == "assistant") "ИИ-помощник" else "EcoAI", fontWeight = FontWeight.Bold) }, actions = {
+            if (route != "assistant") IconButton(onClick = { nav.navigate("assistant") { launchSingleTop = true } }) {
+                Icon(Icons.Outlined.ChatBubbleOutline, "ИИ-помощник")
+            }
             if (route == "scanner") IconButton(onClick = { nav.navigate("history") }) { Icon(Icons.Outlined.History, "История сканирований") }
         }, navigationIcon = {
             if (route !in tabs) IconButton(onClick = { nav.popBackStack() }) { Icon(Icons.Outlined.ArrowBack, "Назад") }
@@ -62,8 +65,24 @@ private val titles = listOf("Сканер", "Карта", "Магазин", "П�
             } }
         }
     }) { padding ->
-        NavHost(nav, "scanner", Modifier.padding(padding)) {
-            composable("scanner") { Scanner(vm, state, { nav.navigate("map") }, { nav.navigate("connection") }) }
+        NavHost(nav, "scanner", Modifier.padding(padding).consumeWindowInsets(padding)) {
+            composable("assistant") { AssistantScreen(vm) }
+            composable("scanner") {
+                Scanner(vm, state, { nav.navigate("map") }) {
+                    val r = state.result
+                    if (r != null && RecognitionPolicy.decide(r) != Decision.CLARIFY) {
+                        val material = when (r.category) {
+                            WasteCategory.PAPER -> if ("картон" in r.material.lowercase()) "картон" else "бумагу"
+                            WasteCategory.GLASS -> "стекло"
+                            WasteCategory.METAL -> "металл"
+                            WasteCategory.PLASTIC -> "пластик"
+                            else -> r.material
+                        }
+                        vm.ask("Как сдать " + material + "?", false)
+                    }
+                    nav.navigate("assistant") { launchSingleTop = true }
+                }
+            }
             composable("connection") { ConnectionSettings(vm, state) { nav.popBackStack() } }
             composable("map") { MapScreen(vm) }
             composable("shop") { Shop(vm) }
@@ -71,7 +90,7 @@ private val titles = listOf("Сканер", "Карта", "Магазин", "П�
             composable("events") { Events(vm) }
             composable("history") { Page("История сканирований") { if (state.scans.isEmpty()) Text("Здесь появятся ваши распознавания."); state.scans.forEach { scan -> Card(Modifier.fillMaxWidth().clickable { vm.open(scan); nav.navigate("scanner") }) { Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) { AsyncImage(File(scan.photo), scan.result.name, Modifier.size(64.dp)); Column(Modifier.padding(start = 12.dp)) { Text(scan.result.name, fontWeight = FontWeight.Bold); Text(if (scan.sorted) "Вы отметили: отсортировано" else "${(scan.result.confidence * 100).toInt()}% уверенности") } } }; }; if (state.scans.isNotEmpty()) OutlinedButton(onClick = vm::clear) { Text("Удалить историю и фотографии") } } }
             composable("categories") { Categories(vm) }
-            composable("privacy") { Page("Конфиденциальность") { Text("Фото хранятся в приватной папке приложения. Выбранная фотография, регион и ответы отправляются на настроенный сервер только после согласия и нажатия «Распознать». Сервер может передать фото AI-провайдеру. Перед подключением сервера ознакомьтесь с его политикой обработки данных."); Text("Геолокация используется по нажатию кнопки на карте. Карта загружает тайлы OpenStreetMap: поставщик получает IP-адрес и область карты. Ссылки открываются во внешних приложениях. Облачная авторизация и рекламные сети не подключены."); Text("Удалите историю кнопкой в разделе истории. Системное удаление данных приложения удаляет все настройки и фото. Для публикации оператор сервера должен дополнить эту политику сроками хранения, контактами и реквизитами.") } }
+            composable("privacy") { Page("Конфиденциальность") { Text("Чат помощника обрабатывается на устройстве. Последние 40 вопросов и ответов хранятся в памяти до очистки чата или завершения сеанса."); Text("Фото хранятся в приватной папке приложения. Выбранная фотография, регион и ответы отправляются на настроенный сервер только после согласия и нажатия «Распознать». Сервер может передать фото AI-провайдеру. Перед подключением сервера ознакомьтесь с его политикой обработки данных."); Text("Геолокация используется по нажатию кнопки на карте. Карта загружает тайлы OpenStreetMap: поставщик получает IP-адрес и область карты. Ссылки открываются во внешних приложениях. Облачная авторизация и рекламные сети не подключены."); Text("Удалите историю кнопкой в разделе истории. Системное удаление данных приложения удаляет все настройки и фото. Для публикации оператор сервера должен дополнить эту политику сроками хранения, контактами и реквизитами.") } }
         }
     }
 }
@@ -79,7 +98,7 @@ private val titles = listOf("Сканер", "Карта", "Магазин", "П�
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) { Text(title, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold); content(); Spacer(Modifier.height(12.dp)) }
 }
 @Composable fun Note(text: String) { Surface(color = MaterialTheme.colorScheme.secondaryContainer, shape = RoundedCornerShape(20.dp)) { Text(text, Modifier.padding(16.dp), style = MaterialTheme.typography.bodyMedium) } }
-@Composable fun Scanner(vm: EcoViewModel, state: UiState, map: () -> Unit, setup: () -> Unit) {
+@Composable fun Scanner(vm: EcoViewModel, state: UiState, map: () -> Unit, assistant: () -> Unit) {
     val context = LocalContext.current
     var cameraUri by rememberSaveable { mutableStateOf<String?>(null) }
     val camera = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok -> cameraUri?.let { value ->
@@ -125,6 +144,11 @@ private val titles = listOf("Сканер", "Карта", "Магазин", "П�
             }
         }
         if (state.busy) LinearProgressIndicator(Modifier.fillMaxWidth())
+        FilledTonalButton(onClick = assistant, enabled = !state.busy, modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp)) {
+            Icon(Icons.Outlined.ChatBubbleOutline, null)
+            Spacer(Modifier.width(8.dp))
+            Text(if (state.result == null) "Спросить ИИ-помощника" else "Как сортировать этот предмет?")
+        }
         state.result?.let { ResultCard(it, vm, map, state) }
     }
     if (confirmUpload) {
